@@ -16,6 +16,7 @@ I build interactive 3D worlds, games, tools, and learning experiences that let p
 | **Shadows of the Golden Gate** | 3D voiced San Francisco mystery adventure spanning 8 landmarks, a playable 1907 flashback, and 22+ tactile puzzles for web and desktop. | [drewcrew.baffico.me](https://drewcrew.baffico.me/) · [Case study](https://baffico.me/projects/drewcrew/) | [shadows-of-the-golden-gate](https://github.com/justinbaffico-svg/shadows-of-the-golden-gate) *(macOS & Windows downloads)* |
 | **Crosswalk VR** | My 2017 Unity & Google Cardboard master's capstone, deconstructed from the original APK and rebuilt in Three.js for web and mobile VR. | [crosswalk.baffico.me](https://crosswalk.baffico.me/) · [Case study](https://baffico.me/projects/crosswalk/) | [crosswalk-vr](https://github.com/justinbaffico-svg/crosswalk-vr) |
 | **CleanTree** | Local-first macOS APFS disk, Git worktree, duplicate, and external-SSD manager with a CLI, SQLite undo log, and read-only MCP server for AI agents. | [Case study](https://baffico.me/projects/cleantree/) | [cleantree](https://github.com/justinbaffico-svg/cleantree) *(macOS app release)* |
+| **Local TTS** | 100% offline native macOS text-to-speech app built to give Skydive and computer-use agents a voice in your earbuds — output-only audio, live speed, Piper CLI, and an opt-in local inbox CLI. | [localtts.baffico.me](https://localtts.baffico.me/) · [Case study](https://baffico.me/projects/local-tts/) | [local-tts](https://github.com/justinbaffico-svg/local-tts) *(macOS `.dmg` release)* |
 | **The Repulsine AI Bake-Off** | Multi-model AI benchmark giving four frontier models identical patent research to compare their interactive 3D viewers, films, and production costs. | [baffico.me/repulsine](https://baffico.me/repulsine/) | [repulsine](https://github.com/justinbaffico-svg/repulsine) |
 | **Miyoo Mini+ Homebrew** | Native-C pocket games (*Humboldt Skate*, *Goatscaping: Yard Rush*, *Brickfall*) cross-compiled for ARM Linux and deployed to the Miyoo Mini Plus (OnionOS). | [Case study](https://baffico.me/projects/homebrew/) | [miyoo-homebrew](https://github.com/justinbaffico-svg/miyoo-homebrew) *(OnionOS app bundles)* |
 | **One House, Two Wind Zones** | Interactive 3D framing and 2D structural plan comparison exploring how a single house design changes across two wind conditions *(unreviewed training draft, not for construction)*. | [baffico.me/blueprints](https://baffico.me/blueprints/) | *Site showcase* |
@@ -40,7 +41,7 @@ I build interactive 3D worlds, games, tools, and learning experiences that let p
 ## Craft & Stack
 
 - **Interactive 3D, Web & Games:** TypeScript, Three.js, WebGL, Apple Quick Look AR (USDZ), React, Vite, HTML5 Canvas, WebRTC, Colyseus, Electron, Unity
-- **Systems, Tools & Handhelds:** Rust, Python, Node.js, macOS / APFS, Model Context Protocol (MCP), C / Linux framebuffer (ARM Linux / OnionOS), Cloudflare Workers & Pages
+- **Systems, Tools & Handhelds:** Swift / AppKit, Rust, Python, Node.js, macOS / APFS, Model Context Protocol (MCP), C / Linux framebuffer (ARM Linux / OnionOS), Cloudflare Workers & Pages
 - **Learning & Media Production:** Instructional Design, Curriculum Architecture, Studio Video & Audio Production, AI-Assisted Workflows & Enterprise Copilot Enablement
 
 ---
